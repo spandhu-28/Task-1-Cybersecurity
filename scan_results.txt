@@ -1,0 +1,7 @@
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+1521/tcp open  oracle
+7070/tcp open  realserver
+8080/tcp open  http-proxy
